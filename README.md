@@ -31,9 +31,9 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm Subodh Subedi, a developer passionate about technology, web development, creative design, and building practical digital solutions.
+Hi, I'm Subodh Subedi — an enthusiastic technology professional with a background in computer systems engineering and analysis. I love exploring how technology can solve real-world problems, and I bring curiosity, creativity, and an analytical mindset to every project.
 
-I enjoy transforming ideas into functional, attractive, and user-friendly applications using modern development technologies.
+I'm especially excited by data engineering: turning raw data into reliable pipelines and useful insights. I also enjoy building polished, user-friendly web applications and continuously learning new tools that help me create smarter digital solutions.
 
 - 💻 Developing responsive websites and web applications.
 - ⚛️ Building interactive user interfaces with React and JavaScript.

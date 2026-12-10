@@ -360,24 +360,53 @@ Designing experiences. Developing solutions. Creating impact.
 
 ## 🎯 Development Focus
 
-| Area | Focus |
-|:---|:---|
-| 🌐 Web Development | Modern and responsive websites |
-| ⚛️ React | Interactive frontend applications |
-| ⚙️ Backend | APIs and server-side development |
-| 🗄️ Database | CRUD operations and data management |
-| 📱 Android | Kotlin and mobile applications |
-| 🎨 UI/UX | Modern and user-friendly interfaces |
-| ☁️ Deployment | Hosting and web deployment |
+<p align="center">The areas I enjoy exploring and building with:</p>
+
+<table>
+<thead>
+<tr>
+<th align="center">Focus Area</th>
+<th align="left">What I’m Exploring</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">🌐 Web Development</td><td>Modern, responsive websites and web applications</td></tr>
+<tr><td align="center">⚛️ React</td><td>Interactive, component-driven frontend experiences</td></tr>
+<tr><td align="center">⚙️ Backend & APIs</td><td>Server-side development and reliable API integrations</td></tr>
+<tr><td align="center">📊 Data Engineering</td><td>Data pipelines and turning raw data into useful insights</td></tr>
+<tr><td align="center">🗄️ Databases</td><td>Data modeling, CRUD workflows, and data management</td></tr>
+<tr><td align="center">📱 Android</td><td>Kotlin and mobile application development</td></tr>
+<tr><td align="center">🎨 UI/UX</td><td>Clear, accessible, and user-friendly interfaces</td></tr>
+<tr><td align="center">☁️ Deployment</td><td>Hosting and bringing projects to the web</td></tr>
+</tbody>
+</table>
 
 ## 🌱 Currently Growing
 
-- Building more advanced React applications.
-- Improving backend and database development.
-- Exploring modern API integrations.
-- Developing practical real-world projects.
-- Learning new tools and development technologies.
-- Improving UI/UX design and frontend architecture.
+<p align="center">I’m always learning by building, experimenting, and refining my craft.</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">⚛️ Frontend & UI/UX</h3>
+<p align="center">Building more advanced React applications while improving visual design and frontend architecture.</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">⚙️ Backend, APIs & Data</h3>
+<p align="center">Strengthening backend and database skills, exploring modern API integrations, and growing in data engineering.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🚀 Real-World Projects</h3>
+<p align="center">Developing practical projects that turn ideas into useful digital solutions.</p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🌱 Continuous Learning</h3>
+<p align="center">Exploring new tools and technologies and applying what I learn to each project.</p>
+</td>
+</tr>
+</table>
 
 ## 🤝 Let's Connect
 

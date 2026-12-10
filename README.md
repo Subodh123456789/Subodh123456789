@@ -368,19 +368,19 @@ Designing experiences. Developing solutions. Creating impact.
 </tr>
 </thead>
 <tbody>
-<tr><td align="center">🌐 Web Development</td><td align="center">Modern, responsive websites and web applications</td></tr>
-<tr><td align="center">⚛️ React</td><td align="center">Interactive, component-driven frontend experiences</td></tr>
-<tr><td align="center">⚙️ Backend & APIs</td><td align="center">Server-side development and reliable API integrations</td></tr>
-<tr><td align="center">📊 Data Engineering</td><td align="center">Data pipelines and turning raw data into useful insights</td></tr>
-<tr><td align="center">🗄️ Databases</td><td align="center">Data modeling, CRUD workflows, and data management</td></tr>
-<tr><td align="center">📱 Android</td><td align="center">Kotlin and mobile application development</td></tr>
-<tr><td align="center">🎨 UI/UX</td><td align="center">Clear, accessible, and user-friendly interfaces</td></tr>
-<tr><td align="center">☁️ Deployment</td><td align="center">Hosting and bringing projects to the web</td></tr>
+<tr><td align="center">🌐 Web Development</td><td align="center">Responsive, accessible experiences shaped by modern web standards and emerging interaction patterns</td></tr>
+<tr><td align="center">⚛️ React</td><td align="center">Component-driven interfaces, modern React patterns, and engaging next-generation web apps</td></tr>
+<tr><td align="center">⚙️ Backend & APIs</td><td align="center">Scalable services, API-first design, and dependable integrations for connected applications</td></tr>
+<tr><td align="center">📊 Data Engineering</td><td align="center">Modern data pipelines, data quality, and turning raw information into timely, useful insights</td></tr>
+<tr><td align="center">🗄️ Databases</td><td align="center">Thoughtful data modeling, efficient CRUD workflows, and reliable storage for growing applications</td></tr>
+<tr><td align="center">📱 Android</td><td align="center">Modern Kotlin development and intuitive mobile experiences for an increasingly mobile-first world</td></tr>
+<tr><td align="center">🎨 UI/UX</td><td align="center">Accessible, user-centered design, evolving interaction patterns, and polished visual systems</td></tr>
+<tr><td align="center">☁️ Deployment</td><td align="center">Cloud hosting, automated delivery, and reliable releases that bring ideas to users</td></tr>
 </tbody>
 </table>
 
 <p align="center"><strong>⌨️ My focus, one line at a time</strong><br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=700&color=9B8CFF&center=true&vCenter=true&width=700&height=42&lines=Web+development+-+responsive+sites;React+-+interactive+experiences;Backend+%26+APIs+-+reliable+integrations;Data+engineering+-+pipelines+and+insights;Databases+-+modeling+and+CRUD;Android+-+Kotlin+mobile+apps;UI%2FUX+-+clear%2C+accessible+design;Deployment+-+bringing+projects+online" alt="Live typewriter cycling through development focus descriptions"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=700&color=9B8CFF&center=true&vCenter=true&width=760&height=42&lines=Next-generation+web+experiences;Modern+React+patterns;Scalable+services+and+APIs;Pipelines%2C+data+quality+and+insights;Reliable+data+for+growing+apps;Kotlin+mobile+experiences;Accessible%2C+user-centered+design;Cloud+delivery+and+reliable+releases" alt="Live typewriter cycling through next-generation development focus areas"/>
 </p>
 
 ## 🌱 Currently Growing

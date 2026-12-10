@@ -155,7 +155,7 @@ An Android messaging project based on Google's Firebase FriendlyChat codelab.
 
 <div align="center">
 
-<a href="https://github.com/Subodh123456789/codelab-friendlychat-android">
+<a href="https://github.com/Subodh123456789/Chatchit-android">
 <img src="https://img.shields.io/badge/⌘_VIEW_SOURCE_CODE-4834d4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -240,14 +240,26 @@ My web projects showcase website customization, business presentation, and creat
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" valign="top" align="center">
 <a href="https://github.com/Subodh123456789/poxnora-db-crud">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=poxnora-db-crud&theme=tokyonight&hide_border=true" width="100%" alt="PoxNora repository"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=poxnora-db-crud&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="PoxNora database CRUD project repository"/>
 </a>
 </td>
-<td width="50%" align="center">
-<a href="https://github.com/Subodh123456789/codelab-friendlychat-android">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=codelab-friendlychat-android&theme=tokyonight&hide_border=true" width="100%" alt="FriendlyChat repository"/>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Subodh123456789/school-management-system">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=school-management-system&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="School management system repository"/>
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Subodh123456789/bulkemail">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=bulkemail&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="Bulk email application repository"/>
+</a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Subodh123456789/Chatchit-android">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=Chatchit-android&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="Chatchit Android messaging app repository"/>
 </a>
 </td>
 </tr>

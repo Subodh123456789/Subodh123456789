@@ -12,15 +12,18 @@
 
 <br/><br/>
 
+<a href="https://github.com/Subodh123456789" target="_blank" rel="noopener noreferrer">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2200&pause=900&color=FFFFFF&background=6C5CE7&center=true&vCenter=true&width=420&height=48&lines=%E2%AD%90+FOLLOW+ME+ON+GITHUB;FOLLOW+FOR+NEW+PROJECTS" alt="Animated button: follow me on GitHub"/>
+</a>
+
+<br/><br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Creative+Problem+Solver;React+%7C+JavaScript+%7C+PHP+Developer;Building+Ideas+Into+Digital+Reality" alt="Animated introduction"/>
 
 <br/>
 
 <a href="https://createwebsites.netlify.app/" target="_blank">
 <img src="https://img.shields.io/badge/🚀_MY_WEB_PROJECTS-4834D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Web Projects"/>
-</a>
-<a href="https://github.com/Subodh123456789">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW_ME-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>

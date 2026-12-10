@@ -360,10 +360,6 @@ Designing experiences. Developing solutions. Creating impact.
 
 ## 🎯 Development Focus
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=700&color=9B8CFF&center=true&vCenter=true&width=700&height=42&lines=Modern+Web+Development;Interactive+React+Experiences;Backend+and+API+Development;Data+Engineering+and+Insights;Android+Apps+with+Kotlin;Thoughtful+UI%2FUX+Design;Deploying+Reliable+Projects" alt="Animated development focus areas"/>
-</p>
-
 <table>
 <thead>
 <tr>
@@ -382,6 +378,10 @@ Designing experiences. Developing solutions. Creating impact.
 <tr><td align="center">☁️ Deployment</td><td align="center">Hosting and bringing projects to the web</td></tr>
 </tbody>
 </table>
+
+<p align="center"><strong>⌨️ My focus, one line at a time</strong><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=700&color=9B8CFF&center=true&vCenter=true&width=700&height=42&lines=Web+development+-+responsive+sites;React+-+interactive+experiences;Backend+%26+APIs+-+reliable+integrations;Data+engineering+-+pipelines+and+insights;Databases+-+modeling+and+CRUD;Android+-+Kotlin+mobile+apps;UI%2FUX+-+clear%2C+accessible+design;Deployment+-+bringing+projects+online" alt="Live typewriter cycling through development focus descriptions"/>
+</p>
 
 ## 🌱 Currently Growing
 

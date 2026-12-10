@@ -31,7 +31,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm Subodh Subedi — an enthusiastic technology professional with a background in computer systems engineering and analysis. I love exploring how technology can solve real-world problems, and I bring curiosity, creativity, and an analytical mindset to every project.
+Hi, I'm Subodh Subedi — an enthusiastic technology professional with a background in Computer Systems Engineering and analysis. I love exploring how technology can solve real-world problems, and I bring curiosity, creativity, and an analytical mindset to every project.
 
 I'm especially excited by data engineering: turning raw data into reliable pipelines and useful insights. I also enjoy building polished, user-friendly web applications and continuously learning new tools that help me create smarter digital solutions.
 

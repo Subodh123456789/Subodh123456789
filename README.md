@@ -29,20 +29,20 @@
 
 </div>
 
-👨‍💻 ABOUT ME
+## 👨‍💻 About Me
 
 Hello! I'm Subodh Subedi, a developer passionate about technology, web development, creative design, and building practical digital solutions.
 
 I enjoy transforming ideas into functional, attractive, and user-friendly applications using modern development technologies.
 
-💻 Developing responsive websites and web applications.
-⚛️ Building interactive user interfaces with React and JavaScript.
-🗄️ Exploring database-driven applications and CRUD systems.
-🌐 Developing websites for businesses and online platforms.
-📱 Exploring Android application development with Kotlin.
-🎨 Passionate about modern UI/UX and creative web experiences.
-🤝 Open to freelance opportunities and collaborations.
-🚀 Continuously learning and improving my development skills.
+- 💻 Developing responsive websites and web applications.
+- ⚛️ Building interactive user interfaces with React and JavaScript.
+- 🗄️ Exploring database-driven applications and CRUD systems.
+- 🌐 Developing websites for businesses and online platforms.
+- 📱 Exploring Android application development with Kotlin.
+- 🎨 Passionate about modern UI/UX and creative web experiences.
+- 🤝 Open to freelance opportunities and collaborations.
+- 🚀 Continuously learning and improving my development skills.
 
 <div align="center">
 
@@ -50,33 +50,33 @@ I enjoy transforming ideas into functional, attractive, and user-friendly applic
 
 </div>
 
-🛠️ TECHNOLOGIES & SKILLS
+## 🛠️ Technologies & Skills
 
 <div align="center">
 
-🎨 Frontend Development
+<h3 align="center">🎨 Frontend Development</h3>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,sass&theme=dark" alt="Frontend skills"/>
 
-⚙️ Backend Development
+<h3 align="center">⚙️ Backend Development</h3>
 
 <img src="https://skillicons.dev/icons?i=nodejs,php&theme=dark" alt="Backend skills"/>
 
-🗄️ Database
+<h3 align="center">🗄️ Database</h3>
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database skills"/>
 
-📱 Android Development
+<h3 align="center">📱 Android Development</h3>
 
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" alt="Android skills"/>
 
-🧰 Tools & Platforms
+<h3 align="center">🧰 Tools &amp; Platforms</h3>
 
 <img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode,aws,netlify&theme=dark" alt="Development tools"/>
 
 </div>
 
-🚀 MY PROJECT SHOWCASE
+## 🚀 Project Showcase
 
 <div align="center">
 
@@ -86,7 +86,7 @@ Explore my applications, development experiments, and creative digital projects.
 
 </div>
 
-🏆 FEATURED PROJECTS
+## 🏆 Featured Projects
 
 <table>
 <tr>
@@ -94,17 +94,7 @@ Explore my applications, development experiments, and creative digital projects.
 
 <div align="center">
 
-🎮 PoxNora Database CRUD
-
-<img src="https://img.shields.io/badge/REACT-APPLICATION-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/●_PROJECT-LIVE_DEMO-00C853?style=for-the-badge"/>
-
-</div>
-
-<div align="center">
-
-🎮 ChatChit chatbpt-Master🎮  
+<h3 align="center">🎮 PoxNora Database CRUD</h3>
 
 <img src="https://img.shields.io/badge/REACT-APPLICATION-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
 
@@ -114,17 +104,15 @@ Explore my applications, development experiments, and creative digital projects.
 
 A React-based application designed to explore PoxNora game-related information, champions, and equipment.
 
-✨ Highlights
-
-Dynamic React rendering
-Search and filtering
-Axios API integration
-Database-oriented architecture
-Responsive interface
-
-⚡ Technologies
-
-React JavaScript Axios CSS3
+<h4>Highlights</h4>
+<ul>
+<li>Dynamic React rendering</li>
+<li>Search and filtering</li>
+<li>Axios API integration</li>
+<li>Database-oriented architecture</li>
+<li>Responsive interface</li>
+</ul>
+<p><strong>Technologies:</strong> React · JavaScript · Axios · CSS3</p>
 
 <div align="center">
 
@@ -145,7 +133,7 @@ React JavaScript Axios CSS3
 
 <div align="center">
 
-💬 Firebase FriendlyChat
+<h3 align="center">💬 Firebase FriendlyChat</h3>
 
 <img src="https://img.shields.io/badge/ANDROID-APPLICATION-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
 
@@ -153,17 +141,15 @@ React JavaScript Axios CSS3
 
 An Android messaging project based on Google's Firebase FriendlyChat codelab.
 
-✨ Highlights
-
-Android application development
-Kotlin-based development
-Firebase integration
-Messaging application concepts
-Mobile application experience
-
-⚡ Technologies
-
-Kotlin Android Firebase
+<h4>Highlights</h4>
+<ul>
+<li>Android application development</li>
+<li>Kotlin-based development</li>
+<li>Firebase integration</li>
+<li>Messaging application concepts</li>
+<li>Mobile application experience</li>
+</ul>
+<p><strong>Technologies:</strong> Kotlin · Android · Firebase</p>
 
 <br/>
 
@@ -183,7 +169,7 @@ Kotlin Android Firebase
 
 <div align="center">
 
-🌐 Personal Web Projects
+<h3 align="center">🌐 Personal Web Projects</h3>
 
 <img src="https://img.shields.io/badge/WEB-PORTFOLIO-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 
@@ -191,16 +177,14 @@ Kotlin Android Firebase
 
 A collection of web development projects showcasing frontend development and creative digital experiences.
 
-✨ Highlights
-
-Responsive website development
-Modern frontend design
-Business-focused interfaces
-Creative web development
-
-⚡ Technologies
-
-HTML CSS JavaScript
+<h4>Highlights</h4>
+<ul>
+<li>Responsive website development</li>
+<li>Modern frontend design</li>
+<li>Business-focused interfaces</li>
+<li>Creative web development</li>
+</ul>
+<p><strong>Technologies:</strong> HTML · CSS · JavaScript</p>
 
 <div align="center">
 
@@ -221,7 +205,7 @@ HTML CSS JavaScript
 
 <div align="center">
 
-💻 Website Design & Development
+<h3 align="center">💻 Website Design &amp; Development</h3>
 
 <img src="https://img.shields.io/badge/WEB-DESIGN-6C5CE7?style=for-the-badge&logo=netlify&logoColor=white"/>
 
@@ -229,16 +213,14 @@ HTML CSS JavaScript
 
 My web projects showcase website customization, business presentation, and creative web solutions.
 
-✨ Highlights
-
-Website design and customization
-Responsive layouts
-WordPress development
-Business website solutions
-
-⚡ Technologies
-
-WordPress Elementor HTML CSS
+<h4>Highlights</h4>
+<ul>
+<li>Website design and customization</li>
+<li>Responsive layouts</li>
+<li>WordPress development</li>
+<li>Business website solutions</li>
+</ul>
+<p><strong>Technologies:</strong> WordPress · Elementor · HTML · CSS</p>
 
 <div align="center">
 
@@ -252,17 +234,24 @@ WordPress Elementor HTML CSS
 </tr>
 </table>
 
-🌟 MORE PROJECTS
+## 🌟 More Projects
 
 <div align="center">
 
-<a href="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=poxnora-db-crud&theme=tokyonight&hide_border=true">
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/Subodh123456789/poxnora-db-crud">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=poxnora-db-crud&theme=tokyonight&hide_border=true" width="100%" alt="PoxNora repository"/>
 </a>
-
-<a href="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=codelab-friendlychat-android&theme=tokyonight&hide_border=true">
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/Subodh123456789/codelab-friendlychat-android">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=codelab-friendlychat-android&theme=tokyonight&hide_border=true" width="100%" alt="FriendlyChat repository"/>
 </a>
+</td>
+</tr>
+</table>
 
 <a href="https://github.com/Subodh123456789?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/>
@@ -270,7 +259,7 @@ WordPress Elementor HTML CSS
 
 </div>
 
-💎 EXPLORE MY PERSONAL PORTFOLIO
+## 💎 Explore My Portfolio
 
 <div align="center">
 
@@ -296,23 +285,28 @@ Designing experiences. Developing solutions. Creating impact.
 
 </div>
 
-📊 GITHUB ANALYTICS
+## 📊 GitHub Analytics
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center">
 <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Subodh123456789&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" alt="GitHub statistics"/>
-
-<br/><br/>
-
+</td>
+<td width="50%" align="center">
 <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subodh123456789&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Most used languages"/>
+</td>
+</tr>
+</table>
 
-<br/><br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Subodh123456789&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=00D9FF&currStreakLabel=9B8CFF" alt="GitHub streak"/>
+<p align="center">
+<img width="70%" src="https://streak-stats.demolab.com?user=Subodh123456789&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=00D9FF&currStreakLabel=9B8CFF" alt="GitHub streak"/>
+</p>
 
 </div>
 
-🐍 CONTRIBUTION ACTIVITY
+## 🐍 Contribution Activity
 
 <div align="center">
 
@@ -320,23 +314,28 @@ Designing experiences. Developing solutions. Creating impact.
 
 </div>
 
-🎯 MY DEVELOPMENT FOCUS
-Area	Focus
-🌐 Web Development	Modern and responsive websites
-⚛️ React	Interactive frontend applications
-⚙️ Backend	APIs and server-side development
-🗄️ Database	CRUD operations and data management
-📱 Android	Kotlin and mobile applications
-🎨 UI/UX	Modern and user-friendly interfaces
-☁️ Deployment	Hosting and web deployment
-🌱 CURRENTLY GROWING
-Building more advanced React applications.
-Improving backend and database development.
-Exploring modern API integrations.
-Developing practical real-world projects.
-Learning new tools and development technologies.
-Improving UI/UX design and frontend architecture.
-🤝 LET'S CONNECT
+## 🎯 Development Focus
+
+| Area | Focus |
+|:---|:---|
+| 🌐 Web Development | Modern and responsive websites |
+| ⚛️ React | Interactive frontend applications |
+| ⚙️ Backend | APIs and server-side development |
+| 🗄️ Database | CRUD operations and data management |
+| 📱 Android | Kotlin and mobile applications |
+| 🎨 UI/UX | Modern and user-friendly interfaces |
+| ☁️ Deployment | Hosting and web deployment |
+
+## 🌱 Currently Growing
+
+- Building more advanced React applications.
+- Improving backend and database development.
+- Exploring modern API integrations.
+- Developing practical real-world projects.
+- Learning new tools and development technologies.
+- Improving UI/UX design and frontend architecture.
+
+## 🤝 Let's Connect
 
 <div align="center">
 

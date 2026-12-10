@@ -238,35 +238,59 @@ My web projects showcase website customization, business presentation, and creat
 
 <div align="center">
 
+<p>Some of the projects I’ve been building — from web apps to Android experiences.</p>
+
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
+<h3 align="center">🎮 PoxNora Database CRUD</h3>
+<p align="center">A React app for exploring PoxNora champions, equipment, and game data.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript"/>
 <a href="https://github.com/Subodh123456789/poxnora-db-crud">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=poxnora-db-crud&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="PoxNora database CRUD project repository"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-6C5CE7?style=flat-square&logo=github&logoColor=white" alt="View PoxNora project"/>
 </a>
+</p>
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
+<h3 align="center">🏫 School Management System</h3>
+<p align="center">A responsive, multilingual school platform for desktop and web.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 <a href="https://github.com/Subodh123456789/school-management-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=school-management-system&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="School management system repository"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-6C5CE7?style=flat-square&logo=github&logoColor=white" alt="View school management system project"/>
 </a>
+</p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
+<h3 align="center">✉️ BulkEmail</h3>
+<p align="center">A bulk email app for sending messages with reusable templates.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript"/>
 <a href="https://github.com/Subodh123456789/bulkemail">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=bulkemail&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="Bulk email application repository"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-6C5CE7?style=flat-square&logo=github&logoColor=white" alt="View BulkEmail project"/>
 </a>
+</p>
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
+<h3 align="center">💬 Chatchit for Android</h3>
+<p align="center">An Android messaging app based on the Firebase FriendlyChat codelab.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
 <a href="https://github.com/Subodh123456789/Chatchit-android">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Subodh123456789&repo=Chatchit-android&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=00D9FF&text_color=C9D1D9" width="100%" alt="Chatchit Android messaging app repository"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-6C5CE7?style=flat-square&logo=github&logoColor=white" alt="View Chatchit Android project"/>
 </a>
+</p>
 </td>
 </tr>
 </table>
 
+<br/>
+
 <a href="https://github.com/Subodh123456789?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
 </a>
 
 </div>

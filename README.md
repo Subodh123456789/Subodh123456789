@@ -4,13 +4,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:09090f,30:302b63,65:6c5ce7,100:00d9ff&text=SUBODH%20SUBEDI&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20WEB%20ENGINEER%20%7C%20CREATIVE%20BUILDER&descSize=13&descAlignY=60&animation=fadeIn" width="100%" alt="Subodh Subedi banner"/>
 
+<br/>
+
+<a href="https://subodhsubedi.netlify.app/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/✦_VISIT_MY_PORTFOLIO-EXPLORE_NOW-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Subodh's portfolio"/>
+</a>
+
+<br/><br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Creative+Problem+Solver;React+%7C+JavaScript+%7C+PHP+Developer;Building+Ideas+Into+Digital+Reality" alt="Animated introduction"/>
 
 <br/>
 
-<a href="https://subodhsubedi.netlify.app/" target="_blank">
-<img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio"/>
-</a>
 <a href="https://createwebsites.netlify.app/" target="_blank">
 <img src="https://img.shields.io/badge/🚀_MY_WEB_PROJECTS-4834D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Web Projects"/>
 </a>

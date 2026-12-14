@@ -350,14 +350,6 @@ Designing experiences. Developing solutions. Creating impact.
 
 </div>
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</div>
-
 ## 🎯 Development Focus
 
 <table>
@@ -439,5 +431,142 @@ Let's turn great ideas into reality. 🚀
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:00D9FF,50:4834D4,100:09090F&section=footer" width="100%" alt="Footer banner"/>
+
+</div>
+
+## 🧭 Beyond the Code
+
+<div align="center">
+
+<table>
+<tr>
+<td width="25%" valign="top" align="center">
+
+### 🧩 Problem Solver
+
+I turn complex requirements into simple, practical, and maintainable solutions.
+
+</td>
+<td width="25%" valign="top" align="center">
+
+### 🎨 Detail Driven
+
+I care about clean interfaces, thoughtful interactions, accessibility, and visual polish.
+
+</td>
+<td width="25%" valign="top" align="center">
+
+### 📈 Growth Mindset
+
+I learn from every project and continuously improve my engineering and design skills.
+
+</td>
+<td width="25%" valign="top" align="center">
+
+### 🤝 Team Player
+
+Clear communication, reliable delivery, and a collaborative approach guide my work.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+## 💼 Professional Opportunities
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 I’m open to
+
+- Freelance web and application development
+- Junior developer and software engineering opportunities
+- Collaborative open-source projects
+- Long-term partnerships and creative challenges
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 I’m interested in
+
+- Full-stack web development
+- React and modern frontend ecosystems
+- Backend APIs and database systems
+- Data engineering and useful data products
+- Android applications with Kotlin
+
+</td>
+</tr>
+</table>
+
+</div>
+
+## 🗺️ My Learning Roadmap
+
+<table>
+<thead>
+<tr>
+<th align="center">🌱 Build</th>
+<th align="center">⚙️ Strengthen</th>
+<th align="center">☁️ Grow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top" align="center">
+
+Create complete, polished applications with thoughtful user experiences.
+
+</td>
+<td valign="top" align="center">
+
+Improve API design, testing, authentication, database modeling, and deployment.
+
+</td>
+<td valign="top" align="center">
+
+Explore cloud architecture, scalable systems, and dependable data pipelines.
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## 🧰 How I Work
+
+<div align="center">
+
+```text
+Understand  →  Plan  →  Build  →  Test  →  Refine  →  Deliver
+```
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-CLEAN_CODE-6C5CE7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PRIORITY-USER_EXPERIENCE-4834D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS_LEARNING-00B4D8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VALUE-QUALITY_AND_RELIABILITY-00C853?style=for-the-badge"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+> _“Code should solve a real problem, create a clear experience, and be ready to grow.”_
+
+<br/>
+
+<a href="https://subodhsubedi.netlify.app/" target="_blank">
+<img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING_GREAT-VISIT_MY_PORTFOLIO-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:09090F,50:4834D4,100:00D9FF&section=footer" width="100%" alt="Final footer banner"/>
 
 </div>
